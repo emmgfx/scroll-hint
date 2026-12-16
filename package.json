@@ -42,10 +42,10 @@
     "build:types": "tsc"
   },
   "devDependencies": {
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "esbuild": "^0.28.2",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "typescript": "^7.0.2"
   },
   "peerDependencies": {
